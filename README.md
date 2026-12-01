@@ -4,6 +4,8 @@
 
 [![Abrir el dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-portafolio-conductual.streamlit.app)
 
+![Disciplina frente a «tú tal como eres»: 1000 futuros simulados a 10 años](docs/report_img/fig4.png)
+
 Una herramienta para que un asesor financiero haga tres cosas con un cliente:
 
 1. **Perfilarlo** con un cuestionario de 11 preguntas, que estima sus parámetros de prospect theory (aversión a pérdidas λ y curvaturas α, β) y detecta dos sesgos: venta por pánico y persecución de rendimiento.
@@ -128,8 +130,8 @@ En la barra lateral se cambian el idioma, la riqueza inicial y la meta. El aseso
 Requiere Python 3.12.
 
 ```bash
-git clone https://github.com/gemunozortiz-cell/dashboard-portafolio-conductual.git
-cd dashboard-portafolio-conductual
+git clone https://github.com/gemunozortiz-cell/behavioral-portfolio-dashboard.git
+cd behavioral-portfolio-dashboard
 python -m venv .venv
 # Windows: .venv\Scripts\activate    ·    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
