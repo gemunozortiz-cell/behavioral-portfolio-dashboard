@@ -6,7 +6,7 @@ Proyecto A. Problema de decisión secuencial con el marco de Powell.
 
 **Resumen.** Una herramienta que perfila a un inversionista con prospect theory, le construye un portafolio con un MILP media-CVaR y simula 10 años mes a mes para mostrarle cuánto le cuesta su propio comportamiento. En la evaluación principal (1000 escenarios) recomendamos **comprar y mantener**: empata con el rebalanceo por bandas y es más simple. Los sesgos del cliente de referencia le quitan **US\$ 53.641** en la mediana (16%). **La recomendación cambia** si el futuro no se parece a la historia con que se armó el portafolio: en la prueba fuera de muestra, re-optimizar cada año gana en las tres fechas de corte.
 
-El código, los datos y las instrucciones están en el README. Las tablas y los gráficos salen del notebook `portafolio_conductual.ipynb`. Dashboard: <https://dashboard-portafolio-conductual.streamlit.app>. Repositorio: <https://github.com/gemunozortiz-cell/dashboard-portafolio-conductual>.
+El código, los datos y las instrucciones están en el README. Las tablas y los gráficos salen del notebook `portafolio_conductual.ipynb`. Dashboard: <https://dashboard-portafolio-conductual.streamlit.app>. Repositorio: <https://github.com/gemunozortiz-cell/behavioral-portfolio-dashboard>.
 
 ## 1. Datos
 
