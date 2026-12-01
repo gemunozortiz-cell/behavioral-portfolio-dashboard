@@ -6,7 +6,7 @@ Project A. Sequential decision problem with Powell's framework.
 
 **Summary.** A tool that profiles an investor with prospect theory, builds their portfolio with a mean-CVaR MILP and simulates 10 years month by month to show what their own behavior costs. In the main evaluation (1,000 scenarios) we recommend **buy and hold**: it ties with band rebalancing and is simpler. The reference client's biases cost **US\$ 53,641** at the median (16%). **The recommendation changes** if the future does not look like the history used to build the portfolio: in the out-of-sample test, re-optimizing every year wins at all three cut dates.
 
-The code, data and instructions are in the README. Tables and charts come from the notebook `portafolio_conductual.ipynb`. Dashboard: <https://dashboard-portafolio-conductual.streamlit.app/?lang=en>. Repository: <https://github.com/gemunozortiz-cell/dashboard-portafolio-conductual>.
+The code, data and instructions are in the README. Tables and charts come from the notebook `portafolio_conductual.ipynb`. Dashboard: <https://dashboard-portafolio-conductual.streamlit.app/?lang=en>. Repository: <https://github.com/gemunozortiz-cell/behavioral-portfolio-dashboard>.
 
 ## 1. Data
 
