@@ -4,6 +4,8 @@
 
 [![Open the dashboard](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-portafolio-conductual.streamlit.app/?lang=en)
 
+![Discipline vs. "you as you are": 1,000 simulated 10-year futures](docs/report_img/fig4.png)
+
 A tool that lets a financial advisor do three things with a client:
 
 1. **Profile them** with an 11-question questionnaire that estimates their prospect-theory parameters (loss aversion λ and curvatures α, β) and detects two biases: panic selling and performance chasing.
@@ -128,8 +130,8 @@ In the sidebar you change the language, the initial wealth and the goal. The adv
 Requires Python 3.12.
 
 ```bash
-git clone https://github.com/gemunozortiz-cell/dashboard-portafolio-conductual.git
-cd dashboard-portafolio-conductual
+git clone https://github.com/gemunozortiz-cell/behavioral-portfolio-dashboard.git
+cd behavioral-portfolio-dashboard
 python -m venv .venv
 # Windows: .venv\Scripts\activate    ·    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
